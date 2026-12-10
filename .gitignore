@@ -1,0 +1,4 @@
+﻿infrapulse-agent/
+infrapulse-backend/
+infrapulse-frontend/
+.env
